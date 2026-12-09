@@ -2,39 +2,39 @@
   "priceDateNote": "Latest available daily closing prices",
   "quotes": {
     "SDGR": {
-      "price": 24.51,
+      "price": 24.39,
       "currency": "USD",
-      "priceDate": "2026-12-07"
+      "priceDate": "2026-12-08"
     },
     "EROC": {
-      "price": 7.18,
+      "price": 6.89,
       "currency": "USD",
-      "priceDate": "2026-12-07"
+      "priceDate": "2026-12-08"
     },
     "ABSI": {
-      "price": 10.85,
+      "price": 10.16,
       "currency": "USD",
-      "priceDate": "2026-12-07"
+      "priceDate": "2026-12-08"
     },
     "ARQT": {
-      "price": 29.94,
+      "price": 30.22,
       "currency": "USD",
-      "priceDate": "2026-12-07"
+      "priceDate": "2026-12-08"
     },
     "NTLA": {
-      "price": 10.82,
+      "price": 10.43,
       "currency": "USD",
-      "priceDate": "2026-12-07"
+      "priceDate": "2026-12-08"
     },
     "LWLG": {
-      "price": 2.99,
+      "price": 3.07,
       "currency": "USD",
-      "priceDate": "2026-12-07"
+      "priceDate": "2026-12-08"
     },
     "LULU": {
-      "price": 96.89,
+      "price": 96.12,
       "currency": "USD",
-      "priceDate": "2026-12-07"
+      "priceDate": "2026-12-08"
     }
   }
 }
