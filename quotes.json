@@ -4,37 +4,37 @@
     "SDGR": {
       "price": 22.65,
       "currency": "USD",
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
     },
     "EROC": {
-      "price": 6.54,
+      "price": 7.02,
       "currency": "USD",
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
     },
     "ABSI": {
-      "price": 10.53,
+      "price": 10.28,
       "currency": "USD",
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
     },
     "ARQT": {
-      "price": 32.15,
+      "price": 32.06,
       "currency": "USD",
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
     },
     "NTLA": {
-      "price": 9.95,
+      "price": 9.18,
       "currency": "USD",
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
     },
     "LWLG": {
-      "price": 2.97,
+      "price": 2.92,
       "currency": "USD",
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
     },
     "LULU": {
-      "price": 95.68,
+      "price": 93.58,
       "currency": "USD",
-      "priceDate": "2026-12-11"
+      "priceDate": "2026-12-14"
     }
   }
 }
